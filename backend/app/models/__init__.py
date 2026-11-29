@@ -1,0 +1,31 @@
+from backend.app.models.entities import (
+    User,
+    Project,
+    Agent,
+    AgentVersion,
+    Dataset,
+    TestCase,
+    EvaluationRun,
+    TestResult,
+    EvaluationScore,
+    TraceRecord,
+    SpanRecord,
+    Experiment,
+    Alert,
+)
+
+__all__ = [
+    "User",
+    "Project",
+    "Agent",
+    "AgentVersion",
+    "Dataset",
+    "TestCase",
+    "EvaluationRun",
+    "TestResult",
+    "EvaluationScore",
+    "TraceRecord",
+    "SpanRecord",
+    "Experiment",
+    "Alert",
+]
