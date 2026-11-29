@@ -281,5 +281,3 @@ The Python tests cover backend APIs/database behavior, the evaluation runner and
 ## Security and operational notes
 
 This project is a development/evaluation harness, not a hardened production deployment. The current API has no authentication or authorization middleware, development secrets and permissive CORS defaults must be replaced, and evaluation progress state is in memory. Do not expose it to an untrusted network with sensitive data until access control, secret management, persistence, and deployment settings have been reviewed.
-#   T r a c e w i s e  
- 
